@@ -1,0 +1,39 @@
+body {
+  background-color: #000000;
+  font-family: Times, New Roman;
+  margin: 40px;
+  color: #ffffff;
+}
+
+h1 {
+  font-weight: bold;
+  background-color: rgb(255, 255, 255);
+  display: inline;
+  color: rgb(0, 0, 0)
+}
+
+h2 {
+  color: #d82d3c;
+}
+
+.gras {
+  font-weight: bold;
+}
+
+img {
+  width: 400px;
+  border: 2px solid #000000;
+}
+
+a {
+  color: #ffffff;
+}
+
+nav {
+  margin-top: 40px;
+}
+
+nav a {
+  margin-right: 20px;
+  font-weight: bold;
+}
